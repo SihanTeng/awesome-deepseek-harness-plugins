@@ -7,6 +7,7 @@ export interface Plugin {
 export const CATEGORY_ORDER = ["Official", "Tool Plugins", "Memory & Context", "Orchestration & Agents", "UI & Interfaces", "Observability & Cost", "Integrations & Apps", "Plugin Development & Utilities", "Learning Resources", "Related Lists"] as const;
 
 export const PLUGINS: Plugin[] = [
+  { name: "dsh-smart-notes", url: "https://github.com/brungcm/dsh-smart-notes", desc: "Local-first smart notes for DeepSeek Harness: capture links and files, extract readable content, create source-backed summaries, and connect knowledge with wikilinks, relations, graphs, and project tips.", cat: "Memory & Context", chip: "Memory", sub: null, stars: null },
   { name: "deepseek-harness", url: "https://github.com/deepseek-ai/deepseek-harness", desc: "The official DeepSeek Harness runtime. Run it with `npx @deepseek-ai/dsh web`.", cat: "Official", chip: "Official", sub: null, stars: 78877 },
   { name: "modlens", url: "https://github.com/liustack/modlens", desc: "The first vision plugin for DeepSeek Harness — paste an image, get analysis; a vision bridge for text-only coding agents.", cat: "Tool Plugins", chip: "Tools", sub: "Vision", stars: 985 },
   { name: "rea", url: "https://github.com/morluto/rea", desc: "Reverse engineer anything with agents, from app behavior down to native binaries.", cat: "Tool Plugins", chip: "Tools", sub: "Misc Tools", stars: 295 },

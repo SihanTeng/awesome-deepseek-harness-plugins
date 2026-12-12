@@ -130,6 +130,7 @@ DeepSeek Harness is built on an architecture where every capability — tools, U
 
 ## Memory & Context
 
+- [DSH Smart Notes](https://github.com/brungcm/dsh-smart-notes) - Save links and files as local notes and connect them with wikilinks and a knowledge graph.
 - [mnemon](https://github.com/mnemon-dev/mnemon) - LLM-supervised persistent memory for AI agents: graph-based recall, cross-session knowledge, single binary.
 - [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) - Cross-session long-term memory plus background self-evolution: five-track memory, git-branch awareness, and skill evolution — pure plugin, no core changes.
 - [billion-context-dsh](https://github.com/Tyan66666/billion-context-dsh) - Model-driven context compression (Active Context Pruning) — the model decides when and what to compress.
