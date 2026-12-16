@@ -189,6 +189,7 @@ DeepSeek Harness is built on an architecture where every capability — tools, U
 - [dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) - Plugin and skin collection for the DSH Web UI: task board, git graph, right-side panel, and remote mobile UI.
 - [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) - A complete sidebar workbench: file rendering/editing, terminal, Git, subagents — with third-party tab registration.
 - [dsh-side-panel](https://github.com/ccq1/dsh-side-panel) - Side panel integrating a file browser, terminal, and Git review.
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) - Try interactive projects in the DSH sidebar and draft a remix prompt that links to the original.
 - [dsh-genui](https://github.com/omdsh-dev/dsh-genui) - GenUI for DSH: interactive UI components rendered inline in assistant replies.
 - [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) - Generative UI plugin: the model draws interactive HTML cards directly into the conversation, with streaming preview.
 - [dsh-notification](https://github.com/omdsh-dev/dsh-notification) - Desktop notifications for turn completions, with per-outcome controls and keyword rules.
