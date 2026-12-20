@@ -312,6 +312,7 @@ DeepSeek Harness is built on an architecture where every capability — tools, U
 - [dsh-web-lan-access](https://github.com/AcidGr/dsh-web-lan-access) - A DeepSeek Harness web plugin for accessing dsh web over the local network.
 - [dsh-feishu](https://github.com/PGZXB/dsh-feishu) - A panel-driven Feishu control console for DeepSeek Harness — every slash command as interactive cards.
 - [dsh-trading](https://github.com/maddogfinance/dsh-trading) - A trading-research workbench for DeepSeek Harness: typed market-data seam and technical analysis.
+- [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - OpenAI & Anthropic multi-model provider plugin (`llm-pi-ai`, `BULLMODEL_API_KEY`) for DeepSeek Harness with live pricing and `$1` budget tools (MIT).
 
 ## Plugin Development & Utilities
 
